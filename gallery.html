@@ -1866,53 +1866,7 @@
                 throw new Error('Gallery collection controls or category sections are missing.');
             }
 
-            let categoryNavResizeObserver;
-            let observedHomeLink;
-            function syncCategoryNavWidth() {
-                if (!window.matchMedia('(min-width: 1025px)').matches) {
-                    categoryNav.style.width = '';
-                    return true;
-                }
-
-                const homeLink = document.querySelector('#site-header .nav-link[data-nav-page="index.html"]');
-                if (!homeLink) return false;
-                if (categoryNavResizeObserver && observedHomeLink !== homeLink) {
-                    categoryNavResizeObserver.observe(homeLink);
-                    observedHomeLink = homeLink;
-                }
-                const availableWidth = homeLink.getBoundingClientRect().right - categoryNav.getBoundingClientRect().left;
-                const width = Math.max(0, availableWidth) + 'px';
-                if (categoryNav.style.width !== width) categoryNav.style.width = width;
-                return true;
-            }
-
-            if (window.ResizeObserver) {
-                categoryNavResizeObserver = new ResizeObserver(() => {
-                    window.requestAnimationFrame(syncCategoryNavWidth);
-                });
-                categoryNavResizeObserver.observe(document.documentElement);
-                categoryNavResizeObserver.observe(categoryNav);
-            }
-            const headerSelector = '#site-header .nav-link[data-nav-page="index.html"]';
-            const headerObserver = new MutationObserver(() => {
-                if (document.querySelector(headerSelector)) {
-                    syncCategoryNavWidth();
-                    headerObserver.disconnect();
-                }
-            });
-            if (document.querySelector(headerSelector)) {
-                syncCategoryNavWidth();
-                headerObserver.disconnect();
-            } else {
-                headerObserver.observe(document.body, { childList: true, subtree: true });
-            }
-            window.addEventListener('resize', syncCategoryNavWidth);
-            window.addEventListener('load', syncCategoryNavWidth);
-            if (document.fonts && document.fonts.ready) {
-                document.fonts.ready.then(syncCategoryNavWidth);
-            }
-
-            const pageSize = 8;
+            const pageSize = 6;
             const gallerySliders = Array.from(document.querySelectorAll('[data-gallery-grid]')).map((group) => {
                 const cards = Array.from(group.children).filter((child) =>
                     child.matches('.gallery-photo-card')
@@ -1956,13 +1910,13 @@
                 const previousButton = document.createElement('button');
                 previousButton.type = 'button';
                 previousButton.className = 'gallery-slider-button';
-                previousButton.setAttribute('aria-label', 'Previous eight images');
+                previousButton.setAttribute('aria-label', 'Previous six images');
                 previousButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
 
                 const nextButton = document.createElement('button');
                 nextButton.type = 'button';
                 nextButton.className = 'gallery-slider-button';
-                nextButton.setAttribute('aria-label', 'Next eight images');
+                nextButton.setAttribute('aria-label', 'Next six images');
                 nextButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
 
                 controls.append(previousButton, nextButton);
