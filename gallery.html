@@ -814,27 +814,12 @@
             <div class="gallery-navigation" aria-label="Gallery navigation">
                 <nav class="gallery-category-nav" aria-label="Gallery categories">
                     <button type="button" class="gallery-category-btn is-active" data-gallery-category="mobile-lab" aria-pressed="true">Mobile Lab</button>
-                    <div class="gallery-main-category">
-                        <button type="button" class="gallery-category-btn" data-main-category="testing" aria-controls="gallery-testing-submenu" aria-expanded="false" aria-pressed="false">Testing</button>
-                        <div class="gallery-category-submenu" id="gallery-testing-submenu" hidden>
-                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="lab-test" aria-pressed="false">Material Testing</button>
-                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="soil-test" aria-pressed="false">Soil Testing</button>
-                        </div>
-                    </div>
-                    <div class="gallery-main-category">
-                        <button type="button" class="gallery-category-btn" data-main-category="photos" aria-controls="gallery-photo-submenu" aria-expanded="false" aria-pressed="false">Photos</button>
-                        <div class="gallery-category-submenu" id="gallery-photo-submenu" hidden>
-                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="lab-photos" aria-pressed="false">Lab Photos</button>
-                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="office-photos" aria-pressed="false">Office Photos</button>
-                        </div>
-                    </div>
-                    <div class="gallery-main-category">
-                        <button type="button" class="gallery-category-btn" data-main-category="inspection" aria-controls="gallery-inspection-submenu" aria-expanded="false" aria-pressed="false">Inspection</button>
-                        <div class="gallery-category-submenu" id="gallery-inspection-submenu" hidden>
-                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="third-party-inspection" aria-pressed="false">3rd Party Inspection</button>
-                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="ndt" aria-pressed="false">NDT Inspection</button>
-                        </div>
-                    </div>
+                    <button type="button" class="gallery-category-btn" data-gallery-category="lab-test" aria-pressed="false">Material Testing</button>
+                    <button type="button" class="gallery-category-btn" data-gallery-category="soil-test" aria-pressed="false">Soil Testing</button>
+                    <button type="button" class="gallery-category-btn" data-gallery-category="lab-photos" aria-pressed="false">Lab Photos</button>
+                    <button type="button" class="gallery-category-btn" data-gallery-category="office-photos" aria-pressed="false">Office Photos</button>
+                    <button type="button" class="gallery-category-btn" data-gallery-category="third-party-inspection" aria-pressed="false">3rd Party Inspection</button>
+                    <button type="button" class="gallery-category-btn" data-gallery-category="ndt" aria-pressed="false">NDT Inspection</button>
                 </nav>
             </div>
 
@@ -1423,7 +1408,7 @@
                                     </span>
                                 </span>
                             </button>
-                            <button type="button" class="gallery-photo-card" aria-label="Preview Civil-Tech Office Lobby — Company Reception">
+                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview Civil-Tech Office Lobby — Company Reception">
                                 <span class="gallery-card-media">
                                     <img src="images/about/loby.png" alt="Civil-Tech Consultants and Engineers office lobby reception wall" loading="lazy" decoding="async">
                                 </span>
@@ -1433,8 +1418,8 @@
                                         <span class="gallery-card-subtitle">Company Reception</span>
                                     </span>
                                 </span>
-                            </button>
-                            <button type="button" class="gallery-photo-card" aria-label="Preview Engineering Review — Team Collaboration">
+                            </button> -->
+                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview Engineering Review — Team Collaboration">
                                 <span class="gallery-card-media">
                                     <img src="images/about/engineering-review.jpg" alt="Engineering team reviewing construction plans together" loading="lazy" decoding="async">
                                 </span>
@@ -1444,7 +1429,7 @@
                                         <span class="gallery-card-subtitle">Team Collaboration</span>
                                     </span>
                                 </span>
-                            </button>
+                            </button> -->
                         </div>
                     </div>
                 </div>
@@ -1874,14 +1859,60 @@
     <script>
         (function () {
             'use strict';
-            const mobileButton = document.querySelector('.gallery-category-btn[data-gallery-category="mobile-lab"]');
-            const mainButtons = Array.from(document.querySelectorAll('.gallery-category-btn[data-main-category]'));
-            const photoSubmenuButtons = Array.from(document.querySelectorAll('.gallery-category-submenu-btn[data-gallery-category]'));
+            const categoryNav = document.querySelector('.gallery-category-nav');
+            const categoryButtons = Array.from(document.querySelectorAll('.gallery-category-btn[data-gallery-category]'));
             const categorySections = Array.from(document.querySelectorAll('.gallery-category-section[data-gallery-category]'));
-            if (!mobileButton || !mainButtons.length || !photoSubmenuButtons.length || !categorySections.length) {
+            if (!categoryNav || categoryButtons.length !== 7 || categorySections.length !== 7) {
                 throw new Error('Gallery collection controls or category sections are missing.');
             }
 
+            let categoryNavResizeObserver;
+            let observedHomeLink;
+            function syncCategoryNavWidth() {
+                if (!window.matchMedia('(min-width: 1025px)').matches) {
+                    categoryNav.style.width = '';
+                    return true;
+                }
+
+                const homeLink = document.querySelector('#site-header .nav-link[data-nav-page="index.html"]');
+                if (!homeLink) return false;
+                if (categoryNavResizeObserver && observedHomeLink !== homeLink) {
+                    categoryNavResizeObserver.observe(homeLink);
+                    observedHomeLink = homeLink;
+                }
+                const availableWidth = homeLink.getBoundingClientRect().right - categoryNav.getBoundingClientRect().left;
+                const width = Math.max(0, availableWidth) + 'px';
+                if (categoryNav.style.width !== width) categoryNav.style.width = width;
+                return true;
+            }
+
+            if (window.ResizeObserver) {
+                categoryNavResizeObserver = new ResizeObserver(() => {
+                    window.requestAnimationFrame(syncCategoryNavWidth);
+                });
+                categoryNavResizeObserver.observe(document.documentElement);
+                categoryNavResizeObserver.observe(categoryNav);
+            }
+            const headerSelector = '#site-header .nav-link[data-nav-page="index.html"]';
+            const headerObserver = new MutationObserver(() => {
+                if (document.querySelector(headerSelector)) {
+                    syncCategoryNavWidth();
+                    headerObserver.disconnect();
+                }
+            });
+            if (document.querySelector(headerSelector)) {
+                syncCategoryNavWidth();
+                headerObserver.disconnect();
+            } else {
+                headerObserver.observe(document.body, { childList: true, subtree: true });
+            }
+            window.addEventListener('resize', syncCategoryNavWidth);
+            window.addEventListener('load', syncCategoryNavWidth);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(syncCategoryNavWidth);
+            }
+
+            const pageSize = 8;
             const gallerySliders = Array.from(document.querySelectorAll('[data-gallery-grid]')).map((group) => {
                 const cards = Array.from(group.children).filter((child) =>
                     child.matches('.gallery-photo-card')
@@ -1900,7 +1931,7 @@
 
                 const pages = [];
                 cards.forEach((card, index) => {
-                    const pageIndex = Math.floor(index / 6);
+                    const pageIndex = Math.floor(index / pageSize);
                     let page = pages[pageIndex];
 
                     if (!page) {
@@ -1908,7 +1939,7 @@
                         page.className = 'gallery-slider-page';
                         page.setAttribute('role', 'group');
                         page.setAttribute('aria-roledescription', 'slide');
-                        page.setAttribute('aria-label', 'Images ' + (pageIndex * 6 + 1) + '-' + Math.min((pageIndex + 1) * 6, cards.length) + ' of ' + cards.length);
+                        page.setAttribute('aria-label', 'Images ' + (pageIndex * pageSize + 1) + '-' + Math.min((pageIndex + 1) * pageSize, cards.length) + ' of ' + cards.length);
                         pages.push(page);
                     }
 
@@ -1925,13 +1956,13 @@
                 const previousButton = document.createElement('button');
                 previousButton.type = 'button';
                 previousButton.className = 'gallery-slider-button';
-                previousButton.setAttribute('aria-label', 'Previous six images');
+                previousButton.setAttribute('aria-label', 'Previous eight images');
                 previousButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
 
                 const nextButton = document.createElement('button');
                 nextButton.type = 'button';
                 nextButton.className = 'gallery-slider-button';
-                nextButton.setAttribute('aria-label', 'Next six images');
+                nextButton.setAttribute('aria-label', 'Next eight images');
                 nextButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
 
                 controls.append(previousButton, nextButton);
@@ -1975,59 +2006,17 @@
                     }
                 });
 
-                const submenuGroups = {
-                    testing: ['lab-test', 'soil-test'],
-                    photos: ['lab-photos', 'office-photos'],
-                    inspection: ['third-party-inspection', 'ndt']
-                };
-                let activeMain = '';
-                Object.keys(submenuGroups).forEach((mainName) => {
-                    if (submenuGroups[mainName].includes(selected)) activeMain = mainName;
-                });
-
-                mobileButton.classList.toggle('is-active', selected === 'mobile-lab');
-                mobileButton.setAttribute('aria-pressed', selected === 'mobile-lab' ? 'true' : 'false');
-                mainButtons.forEach((button) => {
-                    const isActive = button.getAttribute('data-main-category') === activeMain;
-                    button.classList.toggle('is-active', isActive);
-                    button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-                });
-                document.querySelectorAll('.gallery-category-submenu-btn[data-gallery-category]').forEach((button) => {
+                categoryButtons.forEach((button) => {
                     const isActive = button.getAttribute('data-gallery-category') === selected;
                     button.classList.toggle('is-active', isActive);
                     button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
                 });
             }
 
-            mobileButton.addEventListener('click', () => {
-                mainButtons.forEach((button) => {
-                    button.setAttribute('aria-expanded', 'false');
-                    document.getElementById(button.getAttribute('aria-controls')).hidden = true;
-                });
-                gallerySliders.forEach((slider) => slider.reset());
-                showCategory('mobile-lab');
-            });
-
-            mainButtons.forEach((button) => {
-                button.addEventListener('click', () => {
-                    const submenu = document.getElementById(button.getAttribute('aria-controls'));
-                    const willOpen = submenu.hidden;
-                    mainButtons.forEach((otherButton) => {
-                        otherButton.setAttribute('aria-expanded', 'false');
-                        document.getElementById(otherButton.getAttribute('aria-controls')).hidden = true;
-                    });
-                    submenu.hidden = !willOpen;
-                    button.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
-                });
-            });
-            document.querySelectorAll('.gallery-category-submenu-btn[data-gallery-category]').forEach((button) => {
+            categoryButtons.forEach((button) => {
                 button.addEventListener('click', () => {
                     gallerySliders.forEach((slider) => slider.reset());
                     showCategory(button.getAttribute('data-gallery-category'));
-                    mainButtons.forEach((mainButton) => {
-                        mainButton.setAttribute('aria-expanded', 'false');
-                        document.getElementById(mainButton.getAttribute('aria-controls')).hidden = true;
-                    });
                 });
             });
             showCategory('mobile-lab');

@@ -874,6 +874,29 @@
             imgEl.style.setProperty('--lightbox-pan-y', `${panY}px`);
         }
 
+        function positionLightboxNavigation() {
+            if (!imgEl || !imgEl.naturalWidth || !imgEl.naturalHeight || !prevBtn || !nextBtn) return;
+            const figure = imgEl.closest('.lightbox-figure');
+            const panel = imgEl.closest('.lightbox-image-panel');
+            if (!figure || !panel || !imgEl.clientWidth || !imgEl.clientHeight) return;
+
+            const scale = Math.min(
+                imgEl.clientWidth / imgEl.naturalWidth,
+                imgEl.clientHeight / imgEl.naturalHeight
+            );
+            const imageWidth = imgEl.naturalWidth * scale;
+            const imageHeight = imgEl.naturalHeight * scale;
+            const imageLeft = figure.offsetLeft + imgEl.offsetLeft + (imgEl.clientWidth - imageWidth) / 2;
+            const imageTop = figure.offsetTop + imgEl.offsetTop + (imgEl.clientHeight - imageHeight) / 2;
+            const gap = 8;
+
+            prevBtn.style.left = `${imageLeft - prevBtn.offsetWidth - gap}px`;
+            prevBtn.style.top = `${imageTop + imageHeight / 2}px`;
+            nextBtn.style.left = `${imageLeft + imageWidth + gap}px`;
+            nextBtn.style.right = 'auto';
+            nextBtn.style.top = `${imageTop + imageHeight / 2}px`;
+        }
+
         function finishPan(event) {
             if (draggingPointerId !== event.pointerId) return;
             const pointerId = draggingPointerId;
@@ -908,6 +931,7 @@
             }
             renderSlide();
             lightbox.hidden = false;
+            window.requestAnimationFrame(positionLightboxNavigation);
             document.body.classList.add('modal-open');
             setPageInert(true);
             if (closeBtn) closeBtn.focus();
@@ -962,6 +986,8 @@
         if (closeBtn) closeBtn.addEventListener('click', closeLightbox);
         if (prevBtn) prevBtn.addEventListener('click', () => stepSlide(-1));
         if (nextBtn) nextBtn.addEventListener('click', () => stepSlide(1));
+        if (imgEl) imgEl.addEventListener('load', positionLightboxNavigation);
+        window.addEventListener('resize', positionLightboxNavigation);
         if (imgEl) {
             imgEl.addEventListener('dragstart', (event) => event.preventDefault());
             imgEl.addEventListener('pointerdown', (event) => {
