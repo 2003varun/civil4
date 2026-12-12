@@ -1,0 +1,2038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Civil-Tech Consultants &amp; Engineers Pvt. Ltd.</title>
+    <meta name="description" content="Explore infrastructure sectors and project experience of Civil-Tech Consultants &amp; Engineers Pvt. Ltd. across roads &amp; highways, bridges, high-rise buildings, water supply, soil mechanics, and public-sector development works in Karnataka.">
+    <link rel="canonical" href="https://www.civiltechconsultants.com/gallery.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Civil-Tech Consultants &amp; Engineers Pvt. Ltd.">
+    <meta property="og:title" content="Gallery | Civil-Tech Consultants &amp; Engineers Pvt. Ltd.">
+    <meta property="og:description" content="Supporting critical infrastructure across roads, bridges, buildings, water supply, geotechnical engineering, and public-sector projects.">
+    <meta property="og:url" content="https://www.civiltechconsultants.com/gallery.html">
+    <meta property="og:image" content="https://www.civiltechconsultants.com/images/sectors/roads-highways.jpg">
+    <link rel="icon" type="image/png" href="images/logo/civil-tech-emblem.png">
+
+    <!-- Corporate Typography: Open Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <style>
+        /* ======================================================================
+           Gallery Page Scoped Portfolio Redesign (Main Content + Lightbox + BTT Only)
+           Preserves Open Sans typography & leaves shared header/footer untouched.
+           ====================================================================== */
+        #main-content {
+            --gal-bg-white: #FFFFFF;
+            --gal-bg-cream: #FFF4E8;
+            --gal-bg-light: #F7F8FA;
+            --gal-accent: #F5A044;
+            --gal-accent-deep: #E87524;
+            --gal-text: #555555;
+            --gal-heading: #2C2C2C;
+            --gal-border: #E5E7EB;
+            --gal-shadow: 0 6px 22px rgba(0, 0, 0, 0.05);
+            --gal-shadow-hover: 0 14px 32px rgba(232, 117, 36, 0.14);
+            background-color: var(--gal-bg-white);
+            color: var(--gal-text);
+        }
+
+        #main-content .container {
+            width: 100%;
+            max-width: var(--container-max);
+            padding-inline: clamp(20px, 2.25vw, 44px);
+            margin-inline: auto;
+        }
+
+        #main-content .section,
+        #gallery-mobile-lab.section {
+            padding-block: clamp(38px, 3.35vw, 68px);
+        }
+
+        #main-content .section-white {
+            background-color: var(--gal-bg-white);
+            margin-top: 0;
+        }
+
+        #main-content .section-soft {
+            background-color: var(--gal-bg-light);
+            border-top: 1px solid var(--gal-border);
+            border-bottom: 1px solid var(--gal-border);
+        }
+
+        #main-content .section-cream {
+            background-color: var(--gal-bg-cream);
+            border-top: 1px solid rgba(245, 160, 68, 0.35);
+            border-bottom: 1px solid rgba(245, 160, 68, 0.35);
+        }
+
+        #main-content .section-header {
+            max-width: 720px;
+            margin-bottom: 28px;
+        }
+
+        #main-content .section-eyebrow {
+            background-color: var(--gal-bg-cream);
+            color: var(--gal-accent-deep);
+            border: 1px solid rgba(245, 160, 68, 0.45);
+        }
+
+        #main-content .section-cream .section-eyebrow {
+            background-color: var(--gal-bg-white);
+        }
+
+        #main-content .section-title {
+            color: var(--gal-heading);
+            position: relative;
+            padding-bottom: 14px;
+        }
+
+        #main-content .section-title::after {
+            content: '';
+            display: block;
+            width: 48px;
+            height: 3px;
+            border-radius: 999px;
+            background-color: var(--gal-accent-deep);
+            margin: 12px auto 0;
+        }
+
+        #main-content .section-intro {
+            margin-top: 14px;
+            color: var(--gal-text);
+            line-height: 1.7;
+        }
+
+        #main-content :focus-visible {
+            outline: 2px solid var(--gal-accent-deep);
+            outline-offset: 2px;
+        }
+
+        /* 1. Editorial Portfolio Intro Header & Category Filters */
+        #gallery-hero {
+            background-color: var(--gal-bg-cream);
+            border-bottom: 1px solid rgba(245, 160, 68, 0.35);
+            padding: clamp(30px, 2.5vw, 52px) 0 clamp(26px, 2.1vw, 44px);
+            text-align: center;
+        }
+
+        .gallery-hero-inner {
+            max-width: 780px;
+            margin-inline: auto;
+        }
+
+        .gallery-hero-title {
+            margin: 0;
+            font-family: var(--font-heading);
+            font-size: clamp(2rem, 3.2vw, 2.7rem);
+            font-weight: 800;
+            line-height: 1.2;
+            letter-spacing: -0.02em;
+            color: var(--gal-heading);
+        }
+
+        .gallery-hero-title::after {
+            content: '';
+            display: block;
+            width: 56px;
+            height: 3px;
+            border-radius: 999px;
+            background-color: var(--gal-accent-deep);
+            margin: 14px auto 0;
+        }
+
+        .gallery-hero-subtitle {
+            margin: 16px auto 0;
+            max-width: 64ch;
+            font-size: 1.03rem;
+            line-height: 1.68;
+            color: var(--gal-text);
+            font-family: 'Lato', sans-serif;
+        }
+
+        .gallery-category-section[hidden] {
+            display: none;
+        }
+
+        /* 2. Continuous Horizontal Gallery Marquee With Bottom-Left Title Overlay */
+        .gallery-portfolio-grid {
+            --marquee-gap: clamp(12px, 1.05vw, 18px);
+            --marquee-card-w: clamp(270px, 26vw, 430px);
+            --marquee-card-h: clamp(250px, 23.5vw, 390px);
+            --marquee-duration: 78s;
+            --marquee-shift: -50%;
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            margin-inline: auto;
+            padding-block: 4px 6px;
+        }
+
+        #soil-test-gallery {
+            --marquee-duration: 86s;
+        }
+
+        #lab-photos-gallery {
+            --marquee-duration: 35s;
+            --marquee-shift: -25%;
+        }
+
+        #lab-photos-gallery .gallery-card-subtitle {
+            display: none;
+        }
+
+        .gallery-marquee-track {
+            display: flex;
+            align-items: stretch;
+            width: max-content;
+            will-change: transform;
+            animation: gallery-marquee-scroll var(--marquee-duration) linear infinite;
+        }
+
+        .gallery-marquee-group {
+            display: flex;
+            align-items: stretch;
+            gap: var(--marquee-gap);
+            padding-right: var(--marquee-gap);
+            flex-shrink: 0;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .gallery-portfolio-grid:hover .gallery-marquee-track {
+                animation-play-state: paused;
+            }
+        }
+
+        .gallery-portfolio-grid.is-lightbox-paused .gallery-marquee-track {
+            animation-play-state: paused;
+        }
+
+        @keyframes gallery-marquee-scroll {
+            0% {
+                transform: translate3d(0, 0, 0);
+            }
+            100% {
+                transform: translate3d(var(--marquee-shift, -50%), 0, 0);
+            }
+        }
+
+        .gallery-portfolio-grid .gallery-photo-card {
+            position: relative;
+            display: block;
+            flex: 0 0 var(--marquee-card-w);
+            width: var(--marquee-card-w);
+            height: var(--marquee-card-h);
+            padding: 0;
+            margin: 0;
+            border: 1px solid var(--gal-border);
+            border-bottom: 3px solid var(--gal-accent);
+            border-radius: 0;
+            overflow: hidden;
+            background-color: var(--gal-bg-white);
+            box-shadow: var(--gal-shadow);
+            cursor: pointer;
+            text-align: left;
+            transition: transform var(--transition-base),
+                        box-shadow var(--transition-base),
+                        border-bottom-color var(--transition-base);
+        }
+
+        .gallery-portfolio-grid .gallery-photo-card::after {
+            content: none;
+        }
+
+        .gallery-card-media {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: 100%;
+            border-radius: 0;
+            overflow: hidden;
+            background-color: var(--gal-bg-light);
+        }
+
+        .gallery-card-media::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent 52%, rgba(15, 23, 42, 0.56) 100%);
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .gallery-portfolio-grid .gallery-photo-card img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            aspect-ratio: auto;
+            border-radius: 0;
+            object-fit: cover;
+            transition: transform 0.48s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .gallery-portfolio-grid .gallery-photo-card:hover,
+        .gallery-portfolio-grid .gallery-photo-card:focus-visible {
+            transform: translateY(-4px);
+            border-bottom-color: var(--gal-accent-deep);
+            box-shadow: var(--gal-shadow-hover);
+        }
+
+        .gallery-portfolio-grid .gallery-photo-card:hover img,
+        .gallery-portfolio-grid .gallery-photo-card:focus-visible img {
+            transform: scale(1.045);
+        }
+
+        .gallery-card-caption {
+            position: absolute;
+            left: 12px;
+            bottom: 12px;
+            z-index: 2;
+            max-width: calc(100% - 24px);
+            padding: 7px 14px;
+            background: rgba(17, 24, 39, 0.78);
+            backdrop-filter: blur(4px);
+            border: 0;
+            border-left: 3px solid var(--gal-accent);
+            border-radius: 6px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: left;
+            pointer-events: none;
+        }
+
+        .gallery-card-text {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+            min-width: 0;
+        }
+
+        .gallery-card-title {
+            font-family: var(--font-heading);
+            font-size: clamp(0.84rem, 0.85vw, 0.96rem);
+            font-weight: 700;
+            line-height: 1.25;
+            color: #FFFFFF;
+        }
+
+        .gallery-card-subtitle {
+            font-size: clamp(0.73rem, 0.72vw, 0.84rem);
+            font-weight: 500;
+            line-height: 1.28;
+            color: rgba(255, 255, 255, 0.86);
+        }
+
+        .gallery-card-expand {
+            display: none;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .gallery-portfolio-grid {
+                overflow-x: auto;
+            }
+            .gallery-marquee-track {
+                animation: none !important;
+            }
+        }
+
+        /* Component 1: Mobile Lab tailored focal positioning per slot */
+        #mobile-lab-gallery .gallery-photo-card:nth-child(1) img { object-position: center 40%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(2) img { object-position: center 50%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(3) img { object-position: center 52%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(4) img { object-position: center 42%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(5) img { object-position: center 42%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(6) img { object-position: center 40%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(7) img { object-position: center 48%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(8) img { object-position: center 64%; }
+        #mobile-lab-gallery .gallery-photo-card:nth-child(9) img { object-position: center 26%; }
+
+        /* Component 2: Lab Test tailored focal positioning per slot */
+        #lab-test-gallery .gallery-photo-card.lab-test-featured-card img {
+            object-fit: cover;
+        }
+        #lab-test-gallery .gallery-photo-card.lab-test-featured-card:nth-child(1) img { object-position: center 40%; }
+        #lab-test-gallery .gallery-photo-card.lab-test-featured-card:nth-child(2) img { object-position: center 34%; }
+        #lab-test-gallery .gallery-photo-card.lab-test-featured-card:nth-child(3) img { object-position: center 22%; }
+        #lab-test-gallery .gallery-photo-card:nth-child(4) img { object-position: center 32%; }
+        #lab-test-gallery .gallery-photo-card:nth-child(5) img { object-position: center 50%; }
+        #lab-test-gallery .gallery-photo-card:nth-child(6) img { object-position: center 26%; }
+        #lab-test-gallery .gallery-photo-card:nth-child(7) img { object-position: center 32%; }
+        #lab-test-gallery .gallery-photo-card:nth-child(8) img { object-position: center 36%; }
+        #lab-test-gallery .gallery-photo-card:nth-child(9) img { object-position: center 44%; }
+
+        /* Component 3: Soil Test tailored focal positioning per slot (10 Cards) */
+        #soil-test-gallery .gallery-photo-card:nth-child(1) img { object-position: center 32%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(2) img { object-position: center 26%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(3) img { object-position: center 28%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(4) img { object-position: center 22%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(5) img { object-position: center 40%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(6) img { object-position: center 48%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(7) img { object-position: center 44%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(8) img { object-position: center 40%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(9) img { object-position: center 30%; }
+        #soil-test-gallery .gallery-photo-card:nth-child(10) img { object-position: center 28%; }
+
+        /* Component 4: Lab Photos tailored focal positioning (4 Cards) */
+        #lab-photos-gallery .gallery-photo-card:nth-child(1) img { object-position: center 48%; }
+        #lab-photos-gallery .gallery-photo-card:nth-child(2) img { object-position: center 45%; }
+        #lab-photos-gallery .gallery-photo-card:nth-child(3) img { object-position: center 48%; }
+        #lab-photos-gallery .gallery-photo-card:nth-child(4) img { object-position: center 42%; }
+
+        /* 3. Certifications & Accreditations (2x3 Desktop Grid, Equal Cards) */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(min(100%, 300px), 1fr));
+            grid-auto-rows: 1fr;
+            gap: clamp(16px, 1.45vw, 26px);
+            width: 100%;
+            margin-inline: auto;
+        }
+
+        .cert-card {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            background: var(--gal-bg-white);
+            border: 1px solid var(--gal-border);
+            border-radius: 12px;
+            box-shadow: var(--gal-shadow);
+            padding: 24px;
+            height: 100%;
+            transition: transform var(--transition-base),
+                        box-shadow var(--transition-base),
+                        border-color var(--transition-base);
+        }
+
+        .cert-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--gal-shadow-hover);
+            border-color: var(--gal-accent);
+        }
+
+        .cert-logo-box {
+            width: clamp(82px, 6.6vw, 112px);
+            height: clamp(76px, 6.1vw, 104px);
+            padding: 10px;
+            background: #FFFFFF;
+            border: 1px solid var(--gal-border);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .cert-logo-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        .cert-body {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: center;
+            min-width: 0;
+            flex: 1;
+            gap: 6px;
+        }
+
+        .cert-title {
+            margin: 0;
+            font-size: 1.06rem;
+            font-weight: 700;
+            line-height: 1.3;
+            color: var(--gal-heading);
+        }
+
+        .cert-desc {
+            margin: 0;
+            font-size: 0.91rem;
+            line-height: 1.5;
+            color: var(--gal-text);
+        }
+
+        .cert-view-link {
+            margin-top: 4px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--gal-accent-deep);
+            cursor: default;
+            text-decoration: none;
+            transition: color var(--transition-base);
+        }
+
+        a.cert-view-link {
+            cursor: pointer;
+        }
+
+        a.cert-view-link:hover,
+        a.cert-view-link:focus-visible {
+            color: var(--gal-accent);
+            text-decoration: underline;
+        }
+
+        /* 4. Industries & Infrastructure Sectors Grid */
+        #main-content .sectors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr));
+            gap: clamp(16px, 1.45vw, 26px);
+            width: 100%;
+            margin-inline: auto;
+        }
+
+        #main-content .sector-card {
+            margin: 0;
+            padding: 26px 22px;
+            background-color: var(--gal-bg-white);
+            border: 1px solid var(--gal-border);
+            border-bottom: 3px solid var(--gal-accent);
+            border-radius: 12px;
+            box-shadow: var(--gal-shadow);
+            transition: transform var(--transition-base),
+                        border-color var(--transition-base),
+                        box-shadow var(--transition-base);
+        }
+
+        #main-content .sector-card:hover {
+            transform: translateY(-3px);
+            border-bottom-color: var(--gal-accent-deep);
+            box-shadow: var(--gal-shadow-hover);
+        }
+
+        #main-content .sector-marker {
+            background-color: var(--gal-accent-deep);
+        }
+
+        #main-content .sector-card h3 {
+            color: var(--gal-heading);
+        }
+
+        #main-content .sector-card p {
+            color: var(--gal-text);
+        }
+
+        /* 5. Government & Institutional Organizations Served Showcase */
+        .gov-org-grid {
+            --gov-gap: clamp(16px, 1.25vw, 24px);
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: var(--gov-gap);
+            width: 100%;
+            margin-inline: auto;
+        }
+
+        .gov-org-card {
+            flex: 0 0 calc((100% - 3 * var(--gov-gap)) / 4);
+            max-width: calc((100% - 3 * var(--gov-gap)) / 4);
+            min-height: clamp(104px, 7.8vw, 136px);
+            background-color: var(--gal-bg-white);
+            border: 1px solid var(--gal-border);
+            border-bottom: 3px solid var(--gal-accent);
+            border-radius: 12px;
+            padding: 24px 18px;
+            box-shadow: var(--gal-shadow);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            transition: transform var(--transition-base),
+                        box-shadow var(--transition-base),
+                        border-bottom-color var(--transition-base);
+        }
+
+        .gov-org-card:hover {
+            transform: translateY(-3px);
+            border-bottom-color: var(--gal-accent-deep);
+            box-shadow: var(--gal-shadow-hover);
+        }
+
+        .gov-org-title {
+            margin: 0;
+            font-family: var(--font-heading);
+            font-size: 1.08rem;
+            font-weight: 700;
+            line-height: 1.25;
+            color: var(--gal-heading);
+        }
+
+        .gov-org-subtitle {
+            margin: 6px 0 0;
+            font-size: 0.8rem;
+            line-height: 1.38;
+            color: var(--gal-text);
+        }
+
+        /* 6. Client Conversion CTA Band (Light Warm Cream Card, No Dark Navy) */
+        .gallery-cta-band {
+            background-color: var(--gal-bg-cream);
+            border-top: 1px solid rgba(245, 160, 68, 0.35);
+            padding-block: clamp(38px, 3.35vw, 68px);
+        }
+
+        .gallery-cta-card {
+            width: 100%;
+            margin-inline: auto;
+            background-color: var(--gal-bg-white);
+            border: 1px solid rgba(245, 160, 68, 0.45);
+            border-top: 4px solid var(--gal-accent-deep);
+            border-radius: 16px;
+            box-shadow: 0 12px 32px rgba(232, 117, 36, 0.09);
+            padding: 40px 32px;
+            text-align: center;
+        }
+
+        .gallery-cta-title {
+            margin: 8px 0 0;
+            font-family: var(--font-heading);
+            font-size: clamp(1.55rem, 2.4vw, 2.05rem);
+            font-weight: 700;
+            line-height: 1.25;
+            color: var(--gal-heading);
+        }
+
+        .gallery-cta-text {
+            margin: 12px auto 0;
+            max-width: 60ch;
+            font-size: 1rem;
+            line-height: 1.65;
+            color: var(--gal-text);
+        }
+
+        .gallery-cta-actions {
+            margin-top: 26px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 14px;
+        }
+
+        .gallery-btn-primary,
+        .gallery-btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 26px;
+            border-radius: 8px;
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: background-color var(--transition-base),
+                        color var(--transition-base),
+                        border-color var(--transition-base),
+                        transform var(--transition-base),
+                        box-shadow var(--transition-base);
+        }
+
+        .gallery-btn-primary {
+            background-color: var(--gal-accent-deep);
+            border: 1px solid var(--gal-accent-deep);
+            color: #FFFFFF;
+            box-shadow: 0 6px 16px rgba(232, 117, 36, 0.24);
+        }
+
+        .gallery-btn-primary:hover,
+        .gallery-btn-primary:focus-visible {
+            background-color: #D46519;
+            border-color: #D46519;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 22px rgba(232, 117, 36, 0.3);
+        }
+
+        .gallery-btn-secondary {
+            background-color: var(--gal-bg-white);
+            border: 1px solid var(--gal-accent);
+            color: var(--gal-accent-deep);
+        }
+
+        .gallery-btn-secondary:hover,
+        .gallery-btn-secondary:focus-visible {
+            background-color: var(--gal-bg-cream);
+            border-color: var(--gal-accent-deep);
+            transform: translateY(-2px);
+        }
+
+        /* Lightbox & Back-to-Top Gallery Accent Overrides */
+        .gallery-lightbox {
+            background-color: rgba(45, 45, 45, 0.84);
+        }
+
+        .lightbox-dialog {
+            background-color: #FFFFFF;
+            border-top: 4px solid #E87524;
+        }
+
+        .lightbox-header {
+            border-bottom-color: #E5E7EB;
+        }
+
+        .lightbox-category {
+            background-color: #FFF4E8;
+            color: #E87524;
+        }
+
+        .lightbox-counter {
+            color: #2C2C2C;
+        }
+
+        .lightbox-img {
+            background-color: #F7F8FA;
+        }
+
+        .lightbox-caption {
+            color: #555555;
+        }
+
+        .lightbox-nav {
+            border-color: #F5A044;
+            background-color: #FFF4E8;
+            color: #E87524;
+        }
+
+        .lightbox-nav:hover,
+        .lightbox-nav:focus-visible {
+            background-color: #E87524;
+            border-color: #E87524;
+            color: #FFFFFF;
+        }
+
+        .back-to-top {
+            background-color: #F5A044;
+            color: #FFFFFF;
+        }
+
+        .back-to-top:hover,
+        .back-to-top:focus-visible {
+            background-color: #E87524;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 1024px) {
+            #main-content .container {
+                padding-inline: 24px;
+            }
+
+            .gallery-portfolio-grid {
+                --marquee-card-w: clamp(250px, 42vw, 350px);
+                --marquee-card-h: clamp(230px, 34vw, 320px);
+            }
+
+            #main-content .sectors-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 18px;
+            }
+
+            .gov-org-card {
+                flex: 0 0 calc((100% - var(--gov-gap)) / 2);
+                max-width: calc((100% - var(--gov-gap)) / 2);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .cert-grid {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .cert-card {
+                padding: 18px;
+                gap: 16px;
+            }
+
+            .cert-logo-box {
+                width: 80px;
+                height: 76px;
+                padding: 8px;
+            }
+
+            .gallery-cta-card {
+                padding: 32px 22px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            #main-content .container {
+                padding-inline: 16px;
+            }
+
+            #main-content .section,
+            #gallery-mobile-lab.section {
+                padding-block: 38px;
+            }
+
+            #gallery-hero {
+                padding: 34px 0 28px;
+            }
+
+            .gallery-portfolio-grid {
+                --marquee-card-w: clamp(240px, 76vw, 320px);
+                --marquee-card-h: clamp(220px, 64vw, 290px);
+                --marquee-gap: 12px;
+            }
+
+            .gallery-card-caption {
+                left: 10px;
+                bottom: 10px;
+                padding: 6px 12px;
+                max-width: calc(100% - 20px);
+            }
+
+            #main-content .sectors-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .gov-org-card {
+                flex: 0 0 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+    <!-- SECTION 1: UNIFIED HEADER AND NAVIGATION -->
+    <div id="site-header-placeholder"></div>
+
+    <main id="main-content">
+        <section class="gallery-layout" id="gallery-layout" aria-label="Gallery collections">
+            <div class="gallery-navigation" aria-label="Gallery navigation">
+                <nav class="gallery-category-nav" aria-label="Gallery categories">
+                    <button type="button" class="gallery-category-btn is-active" data-gallery-category="mobile-lab" aria-pressed="true">Mobile Lab</button>
+                    <div class="gallery-main-category">
+                        <button type="button" class="gallery-category-btn" data-main-category="testing" aria-controls="gallery-testing-submenu" aria-expanded="false" aria-pressed="false">Testing</button>
+                        <div class="gallery-category-submenu" id="gallery-testing-submenu" hidden>
+                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="lab-test" aria-pressed="false">Material Testing</button>
+                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="soil-test" aria-pressed="false">Soil Testing</button>
+                        </div>
+                    </div>
+                    <div class="gallery-main-category">
+                        <button type="button" class="gallery-category-btn" data-main-category="photos" aria-controls="gallery-photo-submenu" aria-expanded="false" aria-pressed="false">Photos</button>
+                        <div class="gallery-category-submenu" id="gallery-photo-submenu" hidden>
+                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="lab-photos" aria-pressed="false">Lab Photos</button>
+                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="office-photos" aria-pressed="false">Office Photos</button>
+                        </div>
+                    </div>
+                    <div class="gallery-main-category">
+                        <button type="button" class="gallery-category-btn" data-main-category="inspection" aria-controls="gallery-inspection-submenu" aria-expanded="false" aria-pressed="false">Inspection</button>
+                        <div class="gallery-category-submenu" id="gallery-inspection-submenu" hidden>
+                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="third-party-inspection" aria-pressed="false">3rd Party Inspection</button>
+                            <button type="button" class="gallery-category-submenu-btn" data-gallery-category="ndt" aria-pressed="false">NDT Inspection</button>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="gallery-panels" id="gallery-panels">
+
+        <!-- COMPONENT 1: MOBILE LAB -->
+        <section class="section section-white gallery-category-section" id="gallery-mobile-lab" data-gallery-category="mobile-lab" aria-labelledby="mobile-lab-heading">
+            <div class="container">
+                <header class="section-header centered reveal">
+                    <p class="section-eyebrow">Field Testing</p>
+                    <h2 id="mobile-lab-heading" class="section-title">Mobile Lab</h2>
+                    <p class="section-intro">
+                        On-site mobile laboratory units equipped for highway quality assurance, pavement evaluation, and field material testing.
+                    </p>
+                </header>
+
+                <div class="gallery-portfolio-grid reveal" id="mobile-lab-gallery">
+                    <div class="gallery-marquee-track">
+                        <div class="gallery-marquee-group" data-gallery-grid="Mobile Lab">
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Core Extraction — Field Drilling Operations">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/mobile-lab3.png" alt="Engineers extracting pavement concrete core sample on site beside Mobile Lab vehicle" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Core Extraction</span>
+                                <span class="gallery-card-subtitle">Field Drilling Operations</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Field Density Test — Compaction Verification">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/mobile-lab6.jpg" alt="Field compaction and core cutter density testing along road corridor" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Field Density Test</span>
+                                <span class="gallery-card-subtitle">Compaction Verification</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Pavement Evaluation — Bituminous Layer Inspection">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/mobile-lab5.jpg" alt="Civil-Tech engineers checking freshly laid bituminous pavement thickness and temperature" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Pavement Evaluation</span>
+                                <span class="gallery-card-subtitle">Bituminous Layer Inspection</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Mobile Lab Unit — Field Equipment Setup">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/mobil-lab1.jpg" alt="Civil-Tech Mobile Laboratory unit on site with field testing cylinder" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Mobile Lab Unit</span>
+                                <span class="gallery-card-subtitle">Field Equipment Setup</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview On-Site Weighing — Field Sample Analysis">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/Field-Soil-Testing.png" alt="On-site weighing scale measuring soil core specimen on Mobile Lab tailgate" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">On-Site Weighing</span>
+                                <span class="gallery-card-subtitle">Field Sample Analysis</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Sub-Grade Soil Testing — Field Pit & Core Sampling">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/mobil-lab2.jpg" alt="Engineers conducting field pit excavation and sub-grade soil testing " loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Sub-Grade Soil Testing</span>
+                                <span class="gallery-card-subtitle">Field Pit &amp; Core Sampling</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Bitumen Field Testing — On-Site Highway QA/QC">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/mobile-lab4.jpg" alt="Technician conducting on-site asphalt and bitumen field testing beside Mobile Lab vehicle" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Bitumen Field Testing</span>
+                                <span class="gallery-card-subtitle">On-Site Highway QA/QC</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Road Corridor Measurement — Field Survey & Verification">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/road-mesermenting.jpg" alt="Civil-Tech engineers measuring road alignment with distance measuring wheel" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Road Corridor Measurement</span>
+                                <span class="gallery-card-subtitle">Field Survey &amp; Verification</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Site Inspection Team — Mobile QA/QC Operations">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/mobile-lab/Construction-Crew.png" alt="Mobile Lab engineering team coordinating on-site quality assurance checks" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Site Inspection Team</span>
+                                <span class="gallery-card-subtitle">Mobile QA/QC Operations</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPONENT 2: Matrial TEST -->
+        <section class="section section-soft gallery-category-section" id="gallery-lab-test" data-gallery-category="lab-test" aria-labelledby="lab-test-heading" hidden>
+            <div class="container">
+                <header class="section-header centered reveal">
+                    <p class="section-eyebrow">Laboratory Testing</p>
+                    <h2 id="lab-test-heading" class="section-title">Material Testing</h2>
+                    <p class="section-intro">
+                        Precision laboratory material testing conducted in accordance with Indian Standard (IS) methods and ISO/IEC 17025 standards.
+                    </p>
+                </header>
+
+                <div class="gallery-portfolio-grid reveal" id="lab-test-gallery">
+                    <div class="gallery-marquee-track">
+                        <div class="gallery-marquee-group" data-gallery-grid="Lab Test">
+                    <button type="button" class="gallery-photo-card lab-test-featured-card" aria-label="Preview Compression Testing — Digital Compression Machine">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/degital-compression.png" alt="Technician operating Digital Compressive Testing Machine on concrete cube sample" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Compression Testing</span>
+                                <span class="gallery-card-subtitle">Digital Compression Machine</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card lab-test-featured-card" aria-label="Preview Concrete Cube Specimens — Mould & Sample Preparation">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/Concrete-block.png" alt="Prepared concrete cube specimen moulds and masonry blocks in laboratory" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Concrete Cube Specimens</span>
+                                <span class="gallery-card-subtitle">Mould &amp; Sample Preparation</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="12" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card lab-test-featured-card" aria-label="Preview Humidity Chamber Operation — Physical Conformity Testing">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/humidity.png" alt="Technician setting temperature and humidity parameters on curing chamber " loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Humidity Chamber Operation</span>
+                                <span class="gallery-card-subtitle">Physical Conformity Testing</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Cement Consistency — Vicat Apparatus Evaluation">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/maretial-testing2.jpg" alt="Technician conducting standard cement consistency test with Vicat apparatus" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Cement Consistency</span>
+                                <span class="gallery-card-subtitle">Vicat Apparatus Evaluation</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Bitumen Ductility Test — Highway Material Evaluation">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/material-testing5.jpg" alt="Technician conducting bitumen ductility evaluation in controlled water machine" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Bitumen Ductility Test</span>
+                                <span class="gallery-card-subtitle">Highway Material Evaluation</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Mortar Mixing Bench — Physical Conformity Testing">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/Cement-Mixing.png" alt="Laboratory staff preparing standard cement mortar specimen on mixing plate" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Mortar Mixing Bench</span>
+                                <span class="gallery-card-subtitle">Physical Conformity Testing</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Water Bath Conditioning — Temperature Control Testing">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/waterb.png" alt="Controlled temperature water bath conditioning for bituminous and cement samples" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Water Bath Conditioning</span>
+                                <span class="gallery-card-subtitle">Temperature Control Testing</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Aggregate Flakiness Index — IS Sieve & Shape Verification">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/Aggregate-Testing4.png" alt="Laboratory staff performing aggregate flakiness and elongation gauge testing" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Aggregate Flakiness Index</span>
+                                <span class="gallery-card-subtitle">IS Sieve &amp; Shape Verification</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Aggregate Bulk Density — Gradation & Unit Weight">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/testing/stone1.png" alt="Technicians determining aggregate bulk density and unit weight in laboratory" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Aggregate Bulk Density</span>
+                                <span class="gallery-card-subtitle">Gradation &amp; Unit Weight</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPONENT 3: SOIL TEST -->
+        <section class="section section-white gallery-category-section" id="gallery-soil-test" data-gallery-category="soil-test" aria-labelledby="soil-test-heading" hidden>
+            <div class="container">
+                <header class="section-header centered reveal">
+                    <p class="section-eyebrow">Geotechnical Investigation</p>
+                    <h2 id="soil-test-heading" class="section-title">Soil Testing</h2>
+                    <p class="section-intro">
+                        On-site geotechnical borehole drilling, Standard Penetration Testing (SPT), and subsurface soil sampling across project sites.
+                    </p>
+                </header>
+
+                <div class="gallery-portfolio-grid reveal" id="soil-test-gallery">
+                    <div class="gallery-marquee-track">
+                        <div class="gallery-marquee-group" data-gallery-grid="Soil Test">
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Standard Penetration Test (SPT) — Foundation Borehole Investigation">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest9.jpg" alt="Geotechnical team conducting Standard Penetration Test beside a foundation trial pit" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Standard Penetration Test (SPT)</span>
+                                <span class="gallery-card-subtitle">Foundation Borehole Investigation</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Soil Core Extraction — Split Spoon &amp; Sampler Recovery">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest4.jpg" alt="Engineers extracting split-spoon and thin-walled sampler tube during soil exploration" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Soil Core Extraction</span>
+                                <span class="gallery-card-subtitle">Split Spoon &amp; Sampler Recovery</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview SPT Drop Hammer Operation — Dynamic Penetration Evaluation">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest8.jpg" alt="Technicians operating SPT drop hammer assembly near structural excavation" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">SPT Drop Hammer Operation</span>
+                                <span class="gallery-card-subtitle">Dynamic Penetration Evaluation</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Hammer Weight Assembly — Borehole Driving Setup">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest3.jpg" alt="Two technicians driving borehole casing with standard penetration hammer weight" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Hammer Weight Assembly</span>
+                                <span class="gallery-card-subtitle">Borehole Driving Setup</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Manual Auger Boring — Subsurface Strata Profiling">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest10.jpg" alt="Field crew rotating hand auger torque bars for soil strata profiling" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Manual Auger Boring</span>
+                                <span class="gallery-card-subtitle">Subsurface Strata Profiling</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Disturbed Soil Sampling — Field Identification &amp; Bagging">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest2.jpg" alt="Field crew advancing borehole auger with labelled soil sample bags" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Disturbed Soil Sampling</span>
+                                <span class="gallery-card-subtitle">Field Identification &amp; Bagging</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Roadside Borehole Drilling — Pavement Subgrade Investigation">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest1.jpg" alt="Technicians performing roadside borehole drilling for pavement subgrade soil investigation" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Roadside Borehole Drilling</span>
+                                <span class="gallery-card-subtitle">Pavement Subgrade Investigation</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Rotary Auger Advancement — Torque Rod Driving">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest5.jpg" alt="Operators turning borehole auger lever bars during field soil investigation" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Rotary Auger Advancement</span>
+                                <span class="gallery-card-subtitle">Torque Rod Driving</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Geotechnical Field Supervision — Site Boring Inspection">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest6.jpg" alt="Civil-Tech engineers supervising borehole advancement on green project site" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Geotechnical Field Supervision</span>
+                                <span class="gallery-card-subtitle">Site Boring Inspection</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview In-Situ Penetration Testing — Bearing Capacity Assessment">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/soil-testing/soiltest7.jpg" alt="Site inspection team observing SPT hammering for soil bearing capacity testing" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">In-Situ Penetration Testing</span>
+                                <span class="gallery-card-subtitle">Bearing Capacity Assessment</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPONENT 4: LAB PHOTOS -->
+        <section class="section section-soft gallery-category-section" id="gallery-lab-photos" data-gallery-category="lab-photos" aria-labelledby="lab-photos-heading" hidden>
+            <div class="container">
+                <header class="section-header centered reveal">
+                    <p class="section-eyebrow">Testing Facility Views</p>
+                    <h2 id="lab-photos-heading" class="section-title">Lab Photos</h2>
+                    <p class="section-intro">
+                        Inside views of our calibrated cement, aggregate, and highway material testing bays and Basaveshwaranagar laboratory facility.
+                    </p>
+                </header>
+
+                <div class="gallery-portfolio-grid reveal" id="lab-photos-gallery">
+                    <div class="gallery-marquee-track" data-marquee-repeats="3">
+                        <div class="gallery-marquee-group" data-gallery-grid="Lab Photos">
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Cement Testing Room — Mortar Mixing, Sieving &amp; Digital Balances">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/lab/lab1.jpg" alt="Interior view of Civil-Tech Cement Testing Room with weighing balances and arched doorway" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Cement Testing Room</span>
+                                <span class="gallery-card-subtitle">Mortar Mixing, Sieving &amp; Digital Balances</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Bitumen &amp; Highway Lab — Ductility Machine, Water Bath &amp; Cold Storage">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/lab/lab2.jpg" alt="Bitumen and highway materials laboratory bench with ductility test machine and water bath" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Bitumen &amp; Highway Lab</span>
+                                <span class="gallery-card-subtitle">Ductility Machine, Water Bath &amp; Cold Storage</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Aggregate &amp; Curing Bay — IS Sieve Sets, Curing Tank &amp; Weighing Scale">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/lab/lab3.jpg" alt="Aggregate testing bay featuring stacked IS sieves, curing tank, and digital scale" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Aggregate &amp; Curing Bay</span>
+                                <span class="gallery-card-subtitle">IS Sieve Sets, Curing Tank &amp; Weighing Scale</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                    <button type="button" class="gallery-photo-card" aria-label="Preview Basaveshwaranagar Laboratory — NABL-Accredited Materials Testing Facility Entrance">
+                        <span class="gallery-card-media">
+                            <img src="images/gallery/lab/lab4.jpg" alt="Front entrance of Civil-Tech Consultants and Engineers Materials Testing Laboratory in Basaveshwaranagar" loading="eager" decoding="async">
+                        </span>
+                        <span class="gallery-card-caption">
+                            <span class="gallery-card-text">
+                                <span class="gallery-card-title">Basaveshwaranagar Laboratory</span>
+                                <span class="gallery-card-subtitle">NABL-Accredited Materials Testing Facility Entrance</span>
+                            </span>
+                            <span class="gallery-card-expand" aria-hidden="true">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-white gallery-category-section" id="gallery-office-photos" data-gallery-category="office-photos" aria-labelledby="office-photos-heading" hidden>
+            <div class="container">
+                <header class="section-header centered reveal">
+                    <p class="section-eyebrow">Civil-Tech Workplace</p>
+                    <h2 id="office-photos-heading" class="section-title">Office Photos</h2>
+                    <p class="section-intro">A look at Civil-Tech's office spaces and collaborative engineering reviews.</p>
+                </header>
+
+                <div class="gallery-portfolio-grid reveal" id="office-gallery">
+                    <div class="gallery-marquee-track">
+                        <div class="gallery-marquee-group" data-gallery-grid="Office Photos">
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Working Space">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/office/working-space.jpg" alt="Office workstations and workspace" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Working Space</span>
+                                        <span class="gallery-card-subtitle">Office workstations</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Waiting Hall">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/office/waiting-hall.jpg" alt="Office waiting hall with seating area" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Waiting Hall</span>
+                                        <span class="gallery-card-subtitle">Office waiting area</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Office Lobby">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/office/lobby.jpg" alt="Civil-Tech Consultants and Engineers lobby sign" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Office Lobby</span>
+                                        <span class="gallery-card-subtitle">Civil-Tech reception wall</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Office Chamber">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/office/chanber.jpg" alt="Interior office wall with Civil-Tech signage" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Office Chamber</span>
+                                        <span class="gallery-card-subtitle">Office interior</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Civil-Tech Office Lobby — Company Reception">
+                                <span class="gallery-card-media">
+                                    <img src="images/about/loby.png" alt="Civil-Tech Consultants and Engineers office lobby reception wall" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Civil-Tech Office Lobby</span>
+                                        <span class="gallery-card-subtitle">Company Reception</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Engineering Review — Team Collaboration">
+                                <span class="gallery-card-media">
+                                    <img src="images/about/engineering-review.jpg" alt="Engineering team reviewing construction plans together" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Engineering Review</span>
+                                        <span class="gallery-card-subtitle">Team Collaboration</span>
+                                    </span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-white gallery-category-section" id="gallery-third-party-inspection" data-gallery-category="third-party-inspection" aria-labelledby="third-party-inspection-heading" hidden>
+            <div class="container">
+                <header class="section-header centered reveal">
+                    <p class="section-eyebrow">Independent Quality Assurance</p>
+                    <h2 id="third-party-inspection-heading" class="section-title">3rd Party Inspection</h2>
+                    <p class="section-intro">On-site inspection and independent quality checks across field testing and geotechnical investigation work.</p>
+                </header>
+
+                <div class="gallery-portfolio-grid reveal" id="third-party-inspection-gallery">
+                    <div class="gallery-marquee-track">
+                        <div class="gallery-marquee-group" data-gallery-grid="3rd Party Inspection">
+                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview Site Inspection Team — Mobile QA/QC Operations">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/mobile-lab/Construction-Crew.png" alt="Mobile Lab engineering team coordinating on-site quality assurance checks" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Site Inspection Team</span>
+                                        <span class="gallery-card-subtitle">Mobile QA/QC Operations</span>
+                                    </span>
+                                </span>
+                            </button> -->
+                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview In-Situ Penetration Testing — Bearing Capacity Assessment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/soil-testing/soiltest7.jpg" alt="Site inspection team observing SPT hammering for soil bearing capacity testing" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">In-Situ Penetration Testing</span>
+                                        <span class="gallery-card-subtitle">Bearing Capacity Assessment</span>
+                                    </span>
+                                </span>
+                            </button> -->
+                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview Geotechnical Field Supervision — Site Boring Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/soil-testing/soiltest6.jpg" alt="Civil-Tech engineers supervising borehole advancement on a project site" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Geotechnical Field Supervision</span>
+                                        <span class="gallery-card-subtitle">Site Boring Inspection</span>
+                                    </span>
+                                </span>
+                            </button> -->
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Public Building Site Visit — Field Inspection Documentation">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty1.jpg" alt="Engineer documenting a visit outside a public building" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Public Building Site Visit</span>
+                                        <span class="gallery-card-subtitle">Field Inspection Documentation</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Institutional Facility Inspection — Site Review">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty2.jpg" alt="Inspection team outside an institutional building" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Institutional Facility Inspection</span>
+                                        <span class="gallery-card-subtitle">Site Review</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview School Facility Visit — Inspection Record">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty3.jpg" alt="Engineer documenting a visit at a public school facility" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">School Facility Visit</span>
+                                        <span class="gallery-card-subtitle">Inspection Record</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Education Facility Site Review — Field Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty4.jpg" alt="Engineer at the entrance of an education facility during a site visit" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Education Facility Site Review</span>
+                                        <span class="gallery-card-subtitle">Field Inspection</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Public Works Site Visit — Facility Assessment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty5.jpg" alt="Engineer documenting a public facility during an inspection visit" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Public Works Site Visit</span>
+                                        <span class="gallery-card-subtitle">Facility Assessment</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Campus Walkthrough — Site Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty6.jpg" alt="Inspection team walking through a public campus" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Campus Walkthrough</span>
+                                        <span class="gallery-card-subtitle">Site Inspection</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Building Construction Inspection — Structural Site Review">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty7.jpg" alt="Engineer at a building construction site with scaffolding" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Building Construction Inspection</span>
+                                        <span class="gallery-card-subtitle">Structural Site Review</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Public School Inspection — Facility Review">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty8.jpg" alt="Engineer at the entrance of a public school during a site review" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Public School Inspection</span>
+                                        <span class="gallery-card-subtitle">Facility Review</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Construction Site Review — On-Site Assessment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty9.jpg" alt="Engineer documenting conditions at a construction site" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Construction Site Review</span>
+                                        <span class="gallery-card-subtitle">On-Site Assessment</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Building Works Inspection — Project Monitoring">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty10.jpg" alt="Inspection team at a building under construction" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Building Works Inspection</span>
+                                        <span class="gallery-card-subtitle">Project Monitoring</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Institutional Building Visit — Site Documentation">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty11.jpg" alt="Engineer documenting a visit to an institutional building" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Institutional Building Visit</span>
+                                        <span class="gallery-card-subtitle">Site Documentation</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Community Facility Review — Site Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty12.jpg" alt="Inspection visit at a community facility entrance" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Community Facility Review</span>
+                                        <span class="gallery-card-subtitle">Site Inspection</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview School Building Site Visit — Facility Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty13.jpg" alt="Engineer documenting a public school building visit" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">School Building Site Visit</span>
+                                        <span class="gallery-card-subtitle">Facility Inspection</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Institutional Project Review — Building Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdparty14.jpg" alt="Large institutional building during a project review visit" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Institutional Project Review</span>
+                                        <span class="gallery-card-subtitle">Building Inspection</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Public Facility Inspection — Site Visit">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/3rdparty/3rdpart6.jpg" alt="Engineer documenting a visit to a public facility" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Public Facility Inspection</span>
+                                        <span class="gallery-card-subtitle">Site Visit</span>
+                                    </span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-white gallery-category-section" id="gallery-ndt" data-gallery-category="ndt" aria-labelledby="ndt-heading" hidden>
+            <div class="container">
+                <header class="section-header centered reveal">
+                    <p class="section-eyebrow">Structural Assessment</p>
+                    <h2 id="ndt-heading" class="section-title">NDT Inspection</h2>
+                    <p class="section-intro">Non-destructive testing and structural inspections using field instruments to assess building elements without damage.</p>
+                </header>
+
+                <div class="gallery-portfolio-grid reveal" id="ndt-gallery">
+                    <div class="gallery-marquee-track">
+                        <div class="gallery-marquee-group" data-gallery-grid="NDT Inspection">
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Structural Element Inspection — In-Situ NDT Assessment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt1.jpg" alt="Engineers inspecting a structural element inside a building" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Structural Element Inspection</span>
+                                        <span class="gallery-card-subtitle">In-Situ NDT Assessment</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Wall Surface Testing — Portable NDT Equipment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt2.jpg" alt="Technicians using portable equipment to inspect a wall surface" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Wall Surface Testing</span>
+                                        <span class="gallery-card-subtitle">Portable NDT Equipment</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Concrete Surface Assessment — Condition Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt3.jpg" alt="Engineers examining a concrete surface at a building site" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Concrete Surface Assessment</span>
+                                        <span class="gallery-card-subtitle">Condition Inspection</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Column Inspection — Structural Condition Review">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt4.jpg" alt="Engineer inspecting a concrete column in a building" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Column Inspection</span>
+                                        <span class="gallery-card-subtitle">Structural Condition Review</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Building Site Assessment — Project Inspection">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt5.jpg" alt="Building construction site during an engineering inspection visit" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Building Site Assessment</span>
+                                        <span class="gallery-card-subtitle">Project Inspection</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Wall Testing — Portable NDT Instrumentation">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt6.jpg" alt="Inspector applying a portable instrument to a building wall" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Wall Testing</span>
+                                        <span class="gallery-card-subtitle">Portable NDT Instrumentation</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Field NDT Review — On-Site Assessment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt7.jpg" alt="Engineering team reviewing field inspection readings at a building" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Field NDT Review</span>
+                                        <span class="gallery-card-subtitle">On-Site Assessment</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Overhead Structural Inspection — On-Site NDT Assessment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt8.jpg" alt="Technician conducting an inspection near an interior ceiling" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Overhead Structural Inspection</span>
+                                        <span class="gallery-card-subtitle">On-Site NDT Assessment</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Interior Condition Inspection — Building Assessment">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt9.jpg" alt="Inspector examining the interior condition of a building" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Interior Condition Inspection</span>
+                                        <span class="gallery-card-subtitle">Building Assessment</span>
+                                    </span>
+                                </span>
+                            </button>
+                            <button type="button" class="gallery-photo-card" aria-label="Preview Wall Condition Testing — Non-Destructive Evaluation">
+                                <span class="gallery-card-media">
+                                    <img src="images/gallery/ndt/ndt10.jpg" alt="Engineers using inspection equipment to assess a wall surface" loading="lazy" decoding="async">
+                                </span>
+                                <span class="gallery-card-caption">
+                                    <span class="gallery-card-text">
+                                        <span class="gallery-card-title">Wall Condition Testing</span>
+                                        <span class="gallery-card-subtitle">Non-Destructive Evaluation</span>
+                                    </span>
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <div id="site-footer-placeholder"></div>
+
+    <!-- Gallery Lightbox Modal -->
+    <div
+        class="gallery-lightbox"
+        id="gallery-lightbox"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lightbox-title"
+    >
+        <div class="lightbox-dialog" role="document">
+            <div class="lightbox-header">
+                <div class="lightbox-meta">
+                    <span class="lightbox-category" id="lightbox-category">Gallery</span>
+                    <span class="lightbox-counter" id="lightbox-counter">1 / 10</span>
+                </div>
+                <button
+                    type="button"
+                    class="modal-close lightbox-close"
+                    id="lightbox-close-btn"
+                    aria-label="Close image preview"
+                >
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M18 6 6 18M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="lightbox-stage">
+                <div class="lightbox-copy" aria-live="polite">
+                    <h2 class="lightbox-title" id="lightbox-title">Gallery image</h2>
+                    <p class="lightbox-caption" id="lightbox-caption"></p>
+                </div>
+
+                <div class="lightbox-image-panel">
+                    <button
+                        type="button"
+                        class="lightbox-nav lightbox-prev"
+                        id="lightbox-prev-btn"
+                        aria-label="Previous image"
+                    >
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                            <path d="m15 18-6-6 6-6"/>
+                        </svg>
+                    </button>
+
+                    <figure class="lightbox-figure">
+                        <img src="" alt="" id="lightbox-img" class="lightbox-img">
+                    </figure>
+
+                    <button
+                        type="button"
+                        class="lightbox-nav lightbox-next"
+                        id="lightbox-next-btn"
+                        aria-label="Next image"
+                    >
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                            <path d="m9 18 6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <script src="js/script.js" defer></script>
+    <script>
+        (function () {
+            'use strict';
+            const mobileButton = document.querySelector('.gallery-category-btn[data-gallery-category="mobile-lab"]');
+            const mainButtons = Array.from(document.querySelectorAll('.gallery-category-btn[data-main-category]'));
+            const photoSubmenuButtons = Array.from(document.querySelectorAll('.gallery-category-submenu-btn[data-gallery-category]'));
+            const categorySections = Array.from(document.querySelectorAll('.gallery-category-section[data-gallery-category]'));
+            if (!mobileButton || !mainButtons.length || !photoSubmenuButtons.length || !categorySections.length) {
+                throw new Error('Gallery collection controls or category sections are missing.');
+            }
+
+            const gallerySliders = Array.from(document.querySelectorAll('[data-gallery-grid]')).map((group) => {
+                const cards = Array.from(group.children).filter((child) =>
+                    child.matches('.gallery-photo-card')
+                );
+                const viewport = group.closest('.gallery-marquee-track');
+                const gallery = group.closest('.gallery-portfolio-grid');
+                const category = group.getAttribute('data-gallery-grid') || 'Gallery';
+
+                if (!cards.length || !viewport || !gallery) {
+                    throw new Error('Gallery slider markup is incomplete: ' + category);
+                }
+
+                viewport.setAttribute('role', 'region');
+                viewport.setAttribute('aria-roledescription', 'carousel');
+                viewport.setAttribute('aria-label', category + ' images');
+
+                const pages = [];
+                cards.forEach((card, index) => {
+                    const pageIndex = Math.floor(index / 6);
+                    let page = pages[pageIndex];
+
+                    if (!page) {
+                        page = document.createElement('div');
+                        page.className = 'gallery-slider-page';
+                        page.setAttribute('role', 'group');
+                        page.setAttribute('aria-roledescription', 'slide');
+                        page.setAttribute('aria-label', 'Images ' + (pageIndex * 6 + 1) + '-' + Math.min((pageIndex + 1) * 6, cards.length) + ' of ' + cards.length);
+                        pages.push(page);
+                    }
+
+                    page.appendChild(card);
+                });
+
+                pages.forEach((page) => group.appendChild(page));
+
+                const controls = document.createElement('div');
+                controls.className = 'gallery-slider-controls';
+                controls.setAttribute('role', 'group');
+                controls.setAttribute('aria-label', category + ' image navigation');
+
+                const previousButton = document.createElement('button');
+                previousButton.type = 'button';
+                previousButton.className = 'gallery-slider-button';
+                previousButton.setAttribute('aria-label', 'Previous six images');
+                previousButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>';
+
+                const nextButton = document.createElement('button');
+                nextButton.type = 'button';
+                nextButton.className = 'gallery-slider-button';
+                nextButton.setAttribute('aria-label', 'Next six images');
+                nextButton.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>';
+
+                controls.append(previousButton, nextButton);
+                gallery.insertBefore(controls, viewport);
+
+                let currentPage = 0;
+                function goToPage(index) {
+                    currentPage = Math.max(0, Math.min(index, pages.length - 1));
+                    group.style.transform = 'translate3d(-' + (currentPage * 100) + '%, 0, 0)';
+                    pages.forEach((page, pageIndex) => {
+                        const active = pageIndex === currentPage;
+                        page.inert = !active;
+                        page.setAttribute('aria-hidden', active ? 'false' : 'true');
+                    });
+                    previousButton.disabled = currentPage === 0;
+                    nextButton.disabled = currentPage === pages.length - 1;
+                }
+
+                previousButton.addEventListener('click', () => goToPage(currentPage - 1));
+                nextButton.addEventListener('click', () => goToPage(currentPage + 1));
+                goToPage(0);
+
+                return { reset: () => goToPage(0) };
+            });
+
+            function showCategory(selected) {
+                const activeSection = categorySections.find((section) =>
+                    section.getAttribute('data-gallery-category') === selected
+                );
+
+                if (!activeSection) {
+                    console.error('Gallery category not found:', selected);
+                    return;
+                }
+
+                categorySections.forEach((section) => {
+                    const isActive = section === activeSection;
+                    section.hidden = !isActive;
+                    if (isActive) {
+                        section.querySelectorAll('.reveal').forEach((element) => element.classList.add('is-visible'));
+                    }
+                });
+
+                const submenuGroups = {
+                    testing: ['lab-test', 'soil-test'],
+                    photos: ['lab-photos', 'office-photos'],
+                    inspection: ['third-party-inspection', 'ndt']
+                };
+                let activeMain = '';
+                Object.keys(submenuGroups).forEach((mainName) => {
+                    if (submenuGroups[mainName].includes(selected)) activeMain = mainName;
+                });
+
+                mobileButton.classList.toggle('is-active', selected === 'mobile-lab');
+                mobileButton.setAttribute('aria-pressed', selected === 'mobile-lab' ? 'true' : 'false');
+                mainButtons.forEach((button) => {
+                    const isActive = button.getAttribute('data-main-category') === activeMain;
+                    button.classList.toggle('is-active', isActive);
+                    button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                });
+                document.querySelectorAll('.gallery-category-submenu-btn[data-gallery-category]').forEach((button) => {
+                    const isActive = button.getAttribute('data-gallery-category') === selected;
+                    button.classList.toggle('is-active', isActive);
+                    button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                });
+            }
+
+            mobileButton.addEventListener('click', () => {
+                mainButtons.forEach((button) => {
+                    button.setAttribute('aria-expanded', 'false');
+                    document.getElementById(button.getAttribute('aria-controls')).hidden = true;
+                });
+                gallerySliders.forEach((slider) => slider.reset());
+                showCategory('mobile-lab');
+            });
+
+            mainButtons.forEach((button) => {
+                button.addEventListener('click', () => {
+                    const submenu = document.getElementById(button.getAttribute('aria-controls'));
+                    const willOpen = submenu.hidden;
+                    mainButtons.forEach((otherButton) => {
+                        otherButton.setAttribute('aria-expanded', 'false');
+                        document.getElementById(otherButton.getAttribute('aria-controls')).hidden = true;
+                    });
+                    submenu.hidden = !willOpen;
+                    button.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+                });
+            });
+            document.querySelectorAll('.gallery-category-submenu-btn[data-gallery-category]').forEach((button) => {
+                button.addEventListener('click', () => {
+                    gallerySliders.forEach((slider) => slider.reset());
+                    showCategory(button.getAttribute('data-gallery-category'));
+                    mainButtons.forEach((mainButton) => {
+                        mainButton.setAttribute('aria-expanded', 'false');
+                        document.getElementById(mainButton.getAttribute('aria-controls')).hidden = true;
+                    });
+                });
+            });
+            showCategory('mobile-lab');
+        })();
+    </script>
+</body>
+</html>
+
