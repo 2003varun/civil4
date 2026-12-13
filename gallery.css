@@ -271,7 +271,7 @@
 }
 
 .lightbox-dialog {
-    width: min(100%, 1080px);
+    width: min(calc(80% - 50px), 824px);
     max-height: calc(100vh - 40px);
     overflow: auto;
     padding: 22px 24px 24px;
