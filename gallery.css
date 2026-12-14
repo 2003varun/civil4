@@ -1,10 +1,10 @@
 #main-content .gallery-layout {
     --gallery-active-color: #FF7900;
     display: block;
-    width: calc(100% - 12px);
+    width: calc(100% - 52px);
     max-width: var(--container-max);
     margin-inline: auto;
-    padding: clamp(6px, 1vw, 14px) clamp(20px, 2.25vw, 44px) clamp(11px, calc(3vw - 15px), 33px);
+    padding: clamp(9px, calc(1vw + 3px), 17px) clamp(20px, 2.25vw, 44px) clamp(14px, calc(3vw - 12px), 36px);
 }
 
 .gallery-navigation {
@@ -144,7 +144,7 @@
 
 @media (min-width: 761px) {
     #main-content .gallery-layout {
-        max-width: min(calc(94vw - 12px), 1828px);
+        max-width: min(calc(94vw - 52px), 1788px);
     }
 }
 
@@ -384,7 +384,7 @@
 
 @media (max-width: 760px) {
     #main-content .gallery-layout {
-        padding: 9px 20px 36px;
+        padding: 12px 20px 39px;
     }
 
     #gallery-panels .gallery-slider-page {
