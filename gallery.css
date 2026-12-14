@@ -33,11 +33,11 @@
     align-items: center;
     justify-content: center;
     padding: 8px 10px;
-    border: 1px solid #D1D5DB;
-    border-bottom-color: #D1D5DB;
+    border: 1px solid #F1BD92;
+    border-bottom-color: #F1BD92;
     border-radius: 6px 6px 0 0;
-    background: #E5E7EB;
-    color: #6B7280;
+    background: #FFD2AA;
+    color: #963D12;
     font: 600 0.78rem var(--font-heading);
     line-height: 1.1;
     text-align: center;
@@ -48,16 +48,16 @@
 }
 
 .gallery-category-btn:hover {
-    border-color: #CBD0D8;
-    background: #DDE1E7;
+    border-color: #E8A66E;
+    background: #FFC899;
 }
 
 .gallery-category-btn.is-active {
     min-height: 48px;
-    border-color: #FFFFFF;
-    border-bottom-color: #FFFFFF;
-    background: #FFFFFF;
-    color: #1E2246;
+    border-color: #FF7900;
+    border-bottom-color: #FFE3C8;
+    background: #FF7900;
+    color: #FFFFFF;
     font-weight: 700;
 }
 
@@ -68,10 +68,10 @@
 
 #gallery-panels {
     min-width: 0;
-    border: 1px solid #E5E7EB;
+    border: 1px solid #F1BD92;
     border-top: 0;
     border-radius: 0 0 8px 8px;
-    background: #FFFFFF;
+    background: #FFE3C8;
     box-shadow: 0 4px 16px rgba(31, 41, 55, 0.06);
 }
 
@@ -154,7 +154,7 @@
         flex-wrap: wrap;
         align-items: flex-end;
         gap: 6px;
-        border-bottom: 1px solid #FFFFFF;
+        border-bottom: 1px solid #FFE3C8;
     }
 
     .gallery-category-btn {
