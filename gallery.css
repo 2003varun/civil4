@@ -1,4 +1,5 @@
 #main-content .gallery-layout {
+    --gallery-active-color: #FF7900;
     display: block;
     width: calc(100% - 12px);
     max-width: var(--container-max);
@@ -54,11 +55,12 @@
 
 .gallery-category-btn.is-active {
     min-height: 48px;
-    border-color: #FF7900;
-    border-bottom-color: #FFE3C8;
-    background: #FF7900;
+    border-color: var(--gallery-active-color);
+    border-bottom-color: var(--gallery-active-color);
+    background: var(--gallery-active-color);
     color: #FFFFFF;
     font-weight: 700;
+    transition: color var(--transition-base), min-height var(--transition-base);
 }
 
 .gallery-category-label {
@@ -73,6 +75,10 @@
     border-radius: 0 0 8px 8px;
     background: #FFE3C8;
     box-shadow: 0 4px 16px rgba(31, 41, 55, 0.06);
+}
+
+#gallery-panels[data-active-category] {
+    background: var(--gallery-active-color);
 }
 
 #gallery-panels [hidden] {
@@ -428,11 +434,12 @@
     }
 
     .lightbox-figure {
+        height: 48vh;
         max-height: 48vh;
     }
 
     .lightbox-img {
-        height: 46vh;
+        height: 100%;
         max-height: 48vh;
     }
 }

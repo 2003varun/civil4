@@ -808,7 +808,6 @@
 <body>
     <!-- SECTION 1: UNIFIED HEADER AND NAVIGATION -->
     <div id="site-header-placeholder"></div>
-
     <main id="main-content">
         <section class="gallery-layout" id="gallery-layout" aria-label="Gallery collections">
             <div class="gallery-navigation" aria-label="Gallery navigation">
@@ -822,9 +821,7 @@
                     <button type="button" class="gallery-category-btn" data-gallery-category="ndt" aria-pressed="false"><span class="gallery-category-label">NDT Inspection</span></button>
                 </nav>
             </div>
-
-            <div class="gallery-panels" id="gallery-panels">
-
+            <div class="gallery-panels" id="gallery-panels" data-active-category="mobile-lab">
         <!-- COMPONENT 1: MOBILE LAB -->
         <section class="section section-white gallery-category-section" id="gallery-mobile-lab" data-gallery-category="mobile-lab" aria-labelledby="mobile-lab-heading">
             <div class="container">
@@ -835,13 +832,12 @@
                         On-site mobile laboratory units equipped for highway quality assurance, pavement evaluation, and field material testing.
                     </p>
                 </header>
-
                 <div class="gallery-portfolio-grid reveal" id="mobile-lab-gallery">
                     <div class="gallery-marquee-track">
                         <div class="gallery-marquee-group" data-gallery-grid="Mobile Lab">
                     <button type="button" class="gallery-photo-card" aria-label="Preview Core Extraction — Field Drilling Operations">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/mobile-lab/mobile-lab3.png" alt="Engineers extracting pavement concrete core sample on site beside Mobile Lab vehicle" loading="eager" decoding="async">
+                            <img src="images/gallery/mobile-lab/mobilelab0.5.png" alt="Engineers extracting pavement concrete core sample on site beside Mobile Lab vehicle" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -855,7 +851,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Field Density Test — Compaction Verification">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/mobile-lab/mobile-lab6.jpg" alt="Field compaction and core cutter density testing along road corridor" loading="eager" decoding="async">
+                            <img src="images/gallery/mobile-lab/mobilelab0.4.png" alt="Field compaction and core cutter density testing along road corridor" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -883,7 +879,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Mobile Lab Unit — Field Equipment Setup">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/mobile-lab/mobil-lab1.jpg" alt="Civil-Tech Mobile Laboratory unit on site with field testing cylinder" loading="eager" decoding="async">
+                            <img src="images/gallery/mobile-lab/mobilelab0.2.png" alt="Civil-Tech Mobile Laboratory unit on site with field testing cylinder" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -911,7 +907,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Sub-Grade Soil Testing — Field Pit & Core Sampling">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/mobile-lab/mobil-lab2.jpg" alt="Engineers conducting field pit excavation and sub-grade soil testing " loading="eager" decoding="async">
+                            <img src="images/gallery/mobile-lab/mobilelab0.9.jpg" alt="Engineers conducting field pit excavation and sub-grade soil testing " loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -953,7 +949,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Site Inspection Team — Mobile QA/QC Operations">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/mobile-lab/Construction-Crew.png" alt="Mobile Lab engineering team coordinating on-site quality assurance checks" loading="eager" decoding="async">
+                            <img src="images/gallery/mobile-lab/mobilelab0.10.png" alt="Mobile Lab engineering team coordinating on-site quality assurance checks" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -987,7 +983,7 @@
                         <div class="gallery-marquee-group" data-gallery-grid="Lab Test">
                     <button type="button" class="gallery-photo-card lab-test-featured-card" aria-label="Preview Compression Testing — Digital Compression Machine">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/testing/degital-compression.png" alt="Technician operating Digital Compressive Testing Machine on concrete cube sample" loading="eager" decoding="async">
+                            <img src="images/gallery/testing/materialtest0.3.png" alt="Technician operating Digital Compressive Testing Machine on concrete cube sample" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -1015,7 +1011,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card lab-test-featured-card" aria-label="Preview Humidity Chamber Operation — Physical Conformity Testing">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/testing/humidity.png" alt="Technician setting temperature and humidity parameters on curing chamber " loading="eager" decoding="async">
+                            <img src="images/gallery/testing/materialtest0.9.png" alt="Technician setting temperature and humidity parameters on curing chamber " loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -1029,7 +1025,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Cement Consistency — Vicat Apparatus Evaluation">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/testing/material-testing2.jpg" alt="Technician conducting standard cement consistency test with Vicat apparatus" loading="eager" decoding="async">
+                            <img src="images/gallery/testing/materialtest0.8.png" alt="Technician conducting standard cement consistency test with Vicat apparatus" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -1043,7 +1039,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Bitumen Ductility Test — Highway Material Evaluation">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/testing/material-testing5.jpg" alt="Technician conducting bitumen ductility evaluation in controlled water machine" loading="eager" decoding="async">
+                            <img src="images/gallery/testing/materialtest0.7.png" alt="Technician conducting bitumen ductility evaluation in controlled water machine" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -1071,7 +1067,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Water Bath Conditioning — Temperature Control Testing">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/testing/waterb.png" alt="Controlled temperature water bath conditioning for bituminous and cement samples" loading="eager" decoding="async">
+                            <img src="images/gallery/testing/materialtest0.1.png" alt="Controlled temperature water bath conditioning for bituminous and cement samples" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -1099,7 +1095,7 @@
                     </button>
                     <button type="button" class="gallery-photo-card" aria-label="Preview Aggregate Bulk Density — Gradation & Unit Weight">
                         <span class="gallery-card-media">
-                            <img src="images/gallery/testing/stone1.png" alt="Technicians determining aggregate bulk density and unit weight in laboratory" loading="eager" decoding="async">
+                            <img src="images/gallery/testing/materialtest0.2.png" alt="Technicians determining aggregate bulk density and unit weight in laboratory" loading="eager" decoding="async">
                         </span>
                         <span class="gallery-card-caption">
                             <span class="gallery-card-text">
@@ -1447,42 +1443,9 @@
                 <div class="gallery-portfolio-grid reveal" id="third-party-inspection-gallery">
                     <div class="gallery-marquee-track">
                         <div class="gallery-marquee-group" data-gallery-grid="3rd Party Inspection">
-                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview Site Inspection Team — Mobile QA/QC Operations">
-                                <span class="gallery-card-media">
-                                    <img src="images/gallery/mobile-lab/Construction-Crew.png" alt="Mobile Lab engineering team coordinating on-site quality assurance checks" loading="lazy" decoding="async">
-                                </span>
-                                <span class="gallery-card-caption">
-                                    <span class="gallery-card-text">
-                                        <span class="gallery-card-title">Site Inspection Team</span>
-                                        <span class="gallery-card-subtitle">Mobile QA/QC Operations</span>
-                                    </span>
-                                </span>
-                            </button> -->
-                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview In-Situ Penetration Testing — Bearing Capacity Assessment">
-                                <span class="gallery-card-media">
-                                    <img src="images/gallery/soil-testing/soiltest7.jpg" alt="Site inspection team observing SPT hammering for soil bearing capacity testing" loading="lazy" decoding="async">
-                                </span>
-                                <span class="gallery-card-caption">
-                                    <span class="gallery-card-text">
-                                        <span class="gallery-card-title">In-Situ Penetration Testing</span>
-                                        <span class="gallery-card-subtitle">Bearing Capacity Assessment</span>
-                                    </span>
-                                </span>
-                            </button> -->
-                            <!-- <button type="button" class="gallery-photo-card" aria-label="Preview Geotechnical Field Supervision — Site Boring Inspection">
-                                <span class="gallery-card-media">
-                                    <img src="images/gallery/soil-testing/soiltest6.jpg" alt="Civil-Tech engineers supervising borehole advancement on a project site" loading="lazy" decoding="async">
-                                </span>
-                                <span class="gallery-card-caption">
-                                    <span class="gallery-card-text">
-                                        <span class="gallery-card-title">Geotechnical Field Supervision</span>
-                                        <span class="gallery-card-subtitle">Site Boring Inspection</span>
-                                    </span>
-                                </span>
-                            </button> -->
                             <button type="button" class="gallery-photo-card" aria-label="Preview Public Building Site Visit — Field Inspection Documentation">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty1.jpg" alt="Engineer documenting a visit outside a public building" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.12.png" alt="Engineer documenting a visit outside a public building" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1493,7 +1456,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Institutional Facility Inspection — Site Review">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty2.jpg" alt="Inspection team outside an institutional building" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.9.png" alt="Inspection team outside an institutional building" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1504,7 +1467,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview School Facility Visit — Inspection Record">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty3.jpg" alt="Engineer documenting a visit at a public school facility" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.8.png" alt="Engineer documenting a visit at a public school facility" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1515,7 +1478,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Education Facility Site Review — Field Inspection">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty4.jpg" alt="Engineer at the entrance of an education facility during a site visit" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.7.png" alt="Engineer at the entrance of an education facility during a site visit" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1526,7 +1489,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Public Works Site Visit — Facility Assessment">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty5.jpg" alt="Engineer documenting a public facility during an inspection visit" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.6.png" alt="Engineer documenting a public facility during an inspection visit" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1548,7 +1511,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Building Construction Inspection — Structural Site Review">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty7.jpg" alt="Engineer at a building construction site with scaffolding" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.10.png" alt="Engineer at a building construction site with scaffolding" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1559,7 +1522,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Public School Inspection — Facility Review">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty8.jpg" alt="Engineer at the entrance of a public school during a site review" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.5.png" alt="Engineer at the entrance of a public school during a site review" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1570,7 +1533,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Construction Site Review — On-Site Assessment">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty9.jpg" alt="Engineer documenting conditions at a construction site" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.4.png" alt="Engineer documenting conditions at a construction site" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1581,7 +1544,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Building Works Inspection — Project Monitoring">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty10.jpg" alt="Inspection team at a building under construction" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.14.png" alt="Inspection team at a building under construction" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1603,7 +1566,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Community Facility Review — Site Inspection">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty12.jpg" alt="Inspection visit at a community facility entrance" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.2.png" alt="Inspection visit at a community facility entrance" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1614,7 +1577,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview School Building Site Visit — Facility Inspection">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty13.jpg" alt="Engineer documenting a public school building visit" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.1.png" alt="Engineer documenting a public school building visit" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1625,7 +1588,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Institutional Project Review — Building Inspection">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdparty14.jpg" alt="Large institutional building during a project review visit" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.13.png" alt="Large institutional building during a project review visit" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1636,7 +1599,7 @@
                             </button>
                             <button type="button" class="gallery-photo-card" aria-label="Preview Public Facility Inspection — Site Visit">
                                 <span class="gallery-card-media">
-                                    <img src="images/gallery/3rdparty/3rdpart6.jpg" alt="Engineer documenting a visit to a public facility" loading="lazy" decoding="async">
+                                    <img src="images/gallery/3rdparty/3rdparty0.11.png" alt="Engineer documenting a visit to a public facility" loading="lazy" decoding="async">
                                 </span>
                                 <span class="gallery-card-caption">
                                     <span class="gallery-card-text">
@@ -1860,9 +1823,10 @@
         (function () {
             'use strict';
             const categoryNav = document.querySelector('.gallery-category-nav');
+            const galleryPanels = document.getElementById('gallery-panels');
             const categoryButtons = Array.from(document.querySelectorAll('.gallery-category-btn[data-gallery-category]'));
             const categorySections = Array.from(document.querySelectorAll('.gallery-category-section[data-gallery-category]'));
-            if (!categoryNav || categoryButtons.length !== 7 || categorySections.length !== 7) {
+            if (!categoryNav || !galleryPanels || categoryButtons.length !== 7 || categorySections.length !== 7) {
                 throw new Error('Gallery collection controls or category sections are missing.');
             }
 
@@ -1952,6 +1916,7 @@
                     return;
                 }
 
+                galleryPanels.setAttribute('data-active-category', selected);
                 categorySections.forEach((section) => {
                     const isActive = section === activeSection;
                     section.hidden = !isActive;
