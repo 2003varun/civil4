@@ -205,6 +205,20 @@
     object-fit: cover;
 }
 
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/ndt/NDT0.9.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/ndt/NDT0.8.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/ndt/NDT0.7.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/ndt/NDT0.6.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/ndt/NDT0.5.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/ndt/NDT0.2.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/ndt/NDT0.3.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/testing/materialtest0.3.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/testing/materialtest0.1.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/testing/materialtest0.7.png"],
+#gallery-panels .gallery-category-section .gallery-photo-card img[src$="images/gallery/testing/materialtest0.8.png"] {
+    object-position: top center;
+}
+
 .gallery-slider-controls {
     position: absolute;
     left: clamp(-20px, -1.25vw, -16px);
